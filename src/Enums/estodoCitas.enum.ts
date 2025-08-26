@@ -1,0 +1,5 @@
+
+export enum ESTADOCITAS {
+    ACTIVA = 'ACTIVA',
+    CANCELADA = 'CANCELADA'
+}
